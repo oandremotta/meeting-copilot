@@ -1,0 +1,1 @@
+{"version":3,"file":"preload.js","sourceRoot":"","sources":["../electron/preload.ts"],"names":[],"mappings":";;AAAA,uCAAsD;AAStD,wBAAa,CAAC,iBAAiB,CAAC,aAAa,EAAE;IAC7C,YAAY,EAAE,GAAuB,EAAE,CAAC,sBAAW,CAAC,MAAM,CAAC,gBAAgB,CAAC;IAC5E,cAAc,EAAE,GAAqB,EAAE,CAAC,sBAAW,CAAC,MAAM,CAAC,kBAAkB,CAAC;CAC/E,CAAC,CAAC"}

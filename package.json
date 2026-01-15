@@ -1,0 +1,23 @@
+{
+  "name": "meeting-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter @meeting-copilot/api dev\" \"node scripts/delay.js 2000 && pnpm --filter @meeting-copilot/desktop dev\"",
+    "dev:api": "pnpm --filter @meeting-copilot/api dev",
+    "dev:desktop": "pnpm --filter @meeting-copilot/desktop dev",
+    "build": "pnpm --filter @meeting-copilot/shared build && pnpm --filter @meeting-copilot/api build && pnpm --filter @meeting-copilot/desktop build",
+    "build:shared": "pnpm --filter @meeting-copilot/shared build",
+    "build:api": "pnpm --filter @meeting-copilot/api build",
+    "build:desktop": "pnpm --filter @meeting-copilot/desktop build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r clean && rimraf node_modules"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.4.5"
+  }
+}

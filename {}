@@ -1,0 +1,2 @@
+
+C:\workspace\tech-attom\meeting-copilot>  "C:\workspace\tech-attom\meeting-copilot\node_modules\.bin\\node.exe"  "C:\workspace\tech-attom\meeting-copilot\node_modules\.bin\\..\concurrently\dist\bin\concurrently.js" "pnpm --filter @meeting-copilot/api dev" "node -e \"setTimeout(()=,2000)\" && pnpm --filter @meeting-copilot/desktop dev"

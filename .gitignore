@@ -1,0 +1,85 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build outputs
+dist
+out
+release
+build
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+data/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temp files
+temp/
+tmp/
+*.tmp
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test coverage
+coverage
+.nyc_output
+
+# Cache
+.turbo
+.cache
+.eslintcache
+.prettiercache
+
+# Electron
+*.asar
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+
+# Whisper models (large files)
+*.pt
+*.bin
+models/
+
+# Claude Code
+.claude/
+
+# Audio files
+*.webm
+*.wav
+*.mp3
+*.ogg
+*.m4a
+
+# Windows reserved names
+nul
+NUL

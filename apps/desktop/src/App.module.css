@@ -1,0 +1,56 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--color-bg, #0f0f0f);
+  color: var(--color-text, #f0f0f0);
+}
+
+.main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 20px;
+  padding: 20px 24px;
+  overflow: hidden;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 0;
+}
+
+.topRight {
+  flex: 1;
+  min-height: 0;
+}
+
+.bottomRight {
+  flex: 1;
+  min-height: 0;
+}
+
+@media (max-width: 1200px) {
+  .main {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto auto;
+  }
+
+  .rightColumn {
+    flex-direction: row;
+  }
+
+  .topRight,
+  .bottomRight {
+    flex: 1;
+    max-height: 300px;
+  }
+}
